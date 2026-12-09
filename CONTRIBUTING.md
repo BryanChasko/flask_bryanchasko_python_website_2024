@@ -54,7 +54,10 @@ then push. the next person or agent starts from that report
 
 ## commands for this repo
 
-- no format or test command was found in this repo. add the commands here when the repo gets them
+- install (README.md, Installation): `python3 -m venv flask_bryanchasko_venv`, `source flask_bryanchasko_venv/bin/activate`, `pip install -r requirements.txt`
+- run and build (README.md, Usage and Build): `python3 app.py`. flask-freeze writes the static site to `build/` (app.py:43-44)
+- deploy (README.md, Deploy to s3 static website hosting): from `build/`, `aws s3 sync . s3://bryanchaskoflasksite2024/ --delete`, with `--profile` and `--region` written out. run it only when the task says deploy
+- test and lint: none. the repo has no test files and no lint or format config. add them here when it gets them
 - where this repo's README, AGENTS.md or other docs set a stricter rule (a human approval before merge, a release step, a protected file), that rule wins over this file
 
 ## when to stop and ask
